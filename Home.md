@@ -2,7 +2,7 @@
 * [get_login_users](https://github.com/OlegCinema/WikipediaDiscordBot/wiki/get_login_users)
 * [set_login_channel](https://github.com/OlegCinema/WikipediaDiscordBot/wiki/set_login_channel)
 * [set_moderator_role](https://github.com/OlegCinema/WikipediaDiscordBot/wiki/set_moderator_role)
-* set_checking_role
+* [set_checking_role](https://github.com/OlegCinema/WikipediaDiscordBot/wiki/set_checking_role)
 * change_prefix
 * add_user_blacklist
 * remove_user_blacklist
