@@ -5,7 +5,7 @@
 * [set_checking_role](https://github.com/OlegCinema/WikipediaDiscordBot/wiki/set_checking_role)
 * [change_prefix](https://github.com/OlegCinema/WikipediaDiscordBot/wiki/change_prefix)
 * [add_user_blacklist](https://github.com/OlegCinema/WikipediaDiscordBot/wiki/add_user_blacklist)
-* remove_user_blacklist
+* [remove_user_blacklist](https://github.com/OlegCinema/WikipediaDiscordBot/wiki/remove_user_blacklist)
 * get_blacklist
 
 ## Команды, доступные для всех
