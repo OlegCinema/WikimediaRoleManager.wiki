@@ -6,10 +6,10 @@
 * [change_prefix](https://github.com/OlegCinema/WikipediaDiscordBot/wiki/change_prefix)
 * [add_user_blacklist](https://github.com/OlegCinema/WikipediaDiscordBot/wiki/add_user_blacklist)
 * [remove_user_blacklist](https://github.com/OlegCinema/WikipediaDiscordBot/wiki/remove_user_blacklist)
-* get_blacklist
+* [get_blacklist](https://github.com/OlegCinema/WikipediaDiscordBot/wiki/get_blacklist)
 
 ## Команды, доступные для всех
-* help
+* [help](https://github.com/OlegCinema/WikipediaDiscordBot/wiki/help)
 
 ***
 Пожалуйста, не забывайте вводить префикс перед командой. По умолчанию на всех серверах это `$`.
